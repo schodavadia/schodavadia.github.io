@@ -18,15 +18,16 @@ Works in Progress
 **Who Benefits from Million Dollar Plants? The Missing Local Beneficiaries** \
 <span style="font-size:.9em;">with [Rahul Gupta](https://rahul-r-gupta.github.io){:target="_blank"}, [William Kerr](https://www.hbs.edu/faculty/Pages/profile.aspx?facId=337265){:target="_blank"}, and [Stephen Ross](https://econ.uconn.edu/ross/){:target="_blank"}</span>
 
-**Artificial Intelligence and Innovation Rates**
+**A Global View on Local Public Goods** \
+<span style="font-size:.9em;">with [Jed Friedman](https://sites.google.com/site/decrgjedfriedman/home){:target="_blank"}, [Amory Gethin](https://amory-gethin.fr){:target="_blank"}, and [Leora Klapper](https://sites.google.com/site/leoraklapper/home){:target="_blank"}</span>
 
-**Start-Up Employee Business Expenses and Innovation**
+**Demand Generation as Industrial Policy**
 
-**Networks, Social Perception, and Technology Adoption: Evidence From Nepal**
+**Global Aging, Migration, and Structural Change**
 
-**Educational Resource Allocation in Equilibrium**
+**Product Diversification, Risk, and the Gains from Trade**
+
+**Return Migration and Industrial Growth**
 
 **Industrial Growth and Health: Disentangling Pollution and Development**
-
-**Killing For Votes: Political Intimidation and Electoral Outcomes**
 
